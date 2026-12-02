@@ -4,6 +4,7 @@ App web personal de la tía (pulpas Naturandes, La Azulita). HTML, CSS y JS sin 
 Los datos viven en el teléfono (IndexedDB); en el repo no hay ningún dato de ella.
 
 - Enlace: https://thecarlos583.github.io/naturandes/
+- Repo público `Thecarlos583/naturandes` (Carlos lo aprobó el 1-12: Pages gratis exige público; no lleva datos de ella).
 - Prompt: `prompt-52-naturandes-app (3).md` (versión sencilla). La versión grande con Firebase es otro proyecto: `naturandes-app`.
 
 ## Hecho (1-12-2026, versión 52-20261201-2210, caché naturandes-v2)
