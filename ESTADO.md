@@ -8,3 +8,5 @@ en la PC y en el celular a la vez, con todo actualizado solo. Eso necesita sincr
 
 - `index.html` manda a la app nueva y borra lo guardado; `sw.js` se da de baja en los teléfonos que la hayan abierto.
 - El código de la versión sencilla quedó en el historial de git (commit «Naturandes: ruta, cobros, inventario...»).
+
+- 9-dic (seguridad 71): .gitignore ampliado. Informe: Paginas_webs/docs/seguridad.md.

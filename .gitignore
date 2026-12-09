@@ -1,0 +1,8 @@
+# secretos y datos locales (71)
+.env
+.dev.vars
+.wrangler/
+node_modules/
+CLAUDE.local.md
+.venv/
+venv/
